@@ -6,6 +6,20 @@
   <link rel="profile" href="http://gmpg.org/xfn/11">
   
     <?php wp_head(); ?>
+    <!-- Google Analytics 4 -->
+    <script type="text/plain"
+    data-cookieconsent="statistics"
+    src="https://www.googletagmanager.com/gtag/js?id=G-TZBZT23QZR">
+    </script>
+    <script type="text/plain" 
+    data-cookieconsent="statistics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-TZBZT23QZR');
+</script> 
 </head>
 
 <body <?php body_class(); ?>>

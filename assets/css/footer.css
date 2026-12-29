@@ -111,6 +111,13 @@ footer .footer-content {
   stroke: none;
 }
 
+@media (max-width: 991px) {
+  footer .footer-content {
+    gap: 2rem;
+    padding: 3rem 1.5rem 4rem;
+  }
+}
+
 @media (max-width: 767px) {
   footer .footer-content {
     flex-direction: column;
